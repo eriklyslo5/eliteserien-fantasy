@@ -2624,8 +2624,8 @@
     "team_h_difficulty": null,
     "team_a_difficulty": null,
     "finished": false,
-    "team_h_score": 2,
-    "team_a_score": 2
+    "team_h_score": 4,
+    "team_a_score": 3
   },
   {
     "id": 223,
@@ -2636,8 +2636,8 @@
     "team_h_difficulty": null,
     "team_a_difficulty": null,
     "finished": false,
-    "team_h_score": null,
-    "team_a_score": null
+    "team_h_score": 2,
+    "team_a_score": 0
   },
   {
     "id": 220,
@@ -2648,8 +2648,8 @@
     "team_h_difficulty": null,
     "team_a_difficulty": null,
     "finished": false,
-    "team_h_score": null,
-    "team_a_score": null
+    "team_h_score": 2,
+    "team_a_score": 2
   },
   {
     "id": 221,
@@ -2660,8 +2660,8 @@
     "team_h_difficulty": null,
     "team_a_difficulty": null,
     "finished": false,
-    "team_h_score": null,
-    "team_a_score": null
+    "team_h_score": 2,
+    "team_a_score": 1
   },
   {
     "id": 217,
@@ -2672,8 +2672,8 @@
     "team_h_difficulty": null,
     "team_a_difficulty": null,
     "finished": false,
-    "team_h_score": null,
-    "team_a_score": null
+    "team_h_score": 7,
+    "team_a_score": 2
   },
   {
     "id": 222,
@@ -2684,8 +2684,8 @@
     "team_h_difficulty": null,
     "team_a_difficulty": null,
     "finished": false,
-    "team_h_score": null,
-    "team_a_score": null
+    "team_h_score": 1,
+    "team_a_score": 0
   },
   {
     "id": 232,
