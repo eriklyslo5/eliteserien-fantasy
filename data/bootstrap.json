@@ -6305,8 +6305,8 @@
       "position": "KPR",
       "position_id": 1,
       "now_cost": 44,
-      "total_points": 71,
-      "form": "2.8",
+      "total_points": 70,
+      "form": "2.5",
       "selected_by_percent": "8.1",
       "status": "a",
       "news": "",
@@ -7019,8 +7019,8 @@
       "position": "FOR",
       "position_id": 2,
       "now_cost": 43,
-      "total_points": 25,
-      "form": "1.8",
+      "total_points": 27,
+      "form": "2.2",
       "selected_by_percent": "0.1",
       "status": "a",
       "news": "",
@@ -7189,8 +7189,8 @@
       "position": "MID",
       "position_id": 3,
       "now_cost": 62,
-      "total_points": 160,
-      "form": "4.8",
+      "total_points": 161,
+      "form": "5.0",
       "selected_by_percent": "7.6",
       "status": "a",
       "news": "",
@@ -7257,8 +7257,8 @@
       "position": "FOR",
       "position_id": 2,
       "now_cost": 47,
-      "total_points": 44,
-      "form": "4.5",
+      "total_points": 47,
+      "form": "5.2",
       "selected_by_percent": "0.3",
       "status": "a",
       "news": "",
@@ -9987,7 +9987,7 @@
       "deadline_time": "2026-12-13T15:55:00Z",
       "is_current": true,
       "is_next": false,
-      "finished": false
+      "finished": true
     }
   ]
 }
